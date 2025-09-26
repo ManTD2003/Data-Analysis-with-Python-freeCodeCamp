@@ -1,0 +1,39 @@
+/mnt/data2tb/mantran/Test/Data-Analysis-with-Python-freeCodeCamp/boilerplate-page-view-time-series-visualizer/time_series_visualizer.py:55: UserWarning: set_ticklabels() should only be used with a fixed number of ticks, i.e. after set_ticks() or using a FixedLocator.
+  bar_chart.set_xticklabels(bar_chart.get_xticklabels(), rotation=90, horizontalalignment='center')
+/mnt/data2tb/mantran/Test/Data-Analysis-with-Python-freeCodeCamp/boilerplate-page-view-time-series-visualizer/time_series_visualizer.py:55: UserWarning: set_ticklabels() should only be used with a fixed number of ticks, i.e. after set_ticks() or using a FixedLocator.
+  bar_chart.set_xticklabels(bar_chart.get_xticklabels(), rotation=90, horizontalalignment='center')
+./mnt/data2tb/mantran/Test/Data-Analysis-with-Python-freeCodeCamp/boilerplate-page-view-time-series-visualizer/time_series_visualizer.py:55: UserWarning: set_ticklabels() should only be used with a fixed number of ticks, i.e. after set_ticks() or using a FixedLocator.
+  bar_chart.set_xticklabels(bar_chart.get_xticklabels(), rotation=90, horizontalalignment='center')
+./mnt/data2tb/mantran/Test/Data-Analysis-with-Python-freeCodeCamp/boilerplate-page-view-time-series-visualizer/time_series_visualizer.py:55: UserWarning: set_ticklabels() should only be used with a fixed number of ticks, i.e. after set_ticks() or using a FixedLocator.
+  bar_chart.set_xticklabels(bar_chart.get_xticklabels(), rotation=90, horizontalalignment='center')
+F/home/mantran/.local/lib/python3.10/site-packages/seaborn/categorical.py:700: PendingDeprecationWarning: vert: bool will be deprecated in a future version. Use orientation: {'vertical', 'horizontal'} instead.
+  artists = ax.bxp(**boxplot_kws)
+/home/mantran/.local/lib/python3.10/site-packages/seaborn/categorical.py:700: PendingDeprecationWarning: vert: bool will be deprecated in a future version. Use orientation: {'vertical', 'horizontal'} instead.
+  artists = ax.bxp(**boxplot_kws)
+./home/mantran/.local/lib/python3.10/site-packages/seaborn/categorical.py:700: PendingDeprecationWarning: vert: bool will be deprecated in a future version. Use orientation: {'vertical', 'horizontal'} instead.
+  artists = ax.bxp(**boxplot_kws)
+/home/mantran/.local/lib/python3.10/site-packages/seaborn/categorical.py:700: PendingDeprecationWarning: vert: bool will be deprecated in a future version. Use orientation: {'vertical', 'horizontal'} instead.
+  artists = ax.bxp(**boxplot_kws)
+./home/mantran/.local/lib/python3.10/site-packages/seaborn/categorical.py:700: PendingDeprecationWarning: vert: bool will be deprecated in a future version. Use orientation: {'vertical', 'horizontal'} instead.
+  artists = ax.bxp(**boxplot_kws)
+/home/mantran/.local/lib/python3.10/site-packages/seaborn/categorical.py:700: PendingDeprecationWarning: vert: bool will be deprecated in a future version. Use orientation: {'vertical', 'horizontal'} instead.
+  artists = ax.bxp(**boxplot_kws)
+./home/mantran/.local/lib/python3.10/site-packages/seaborn/categorical.py:700: PendingDeprecationWarning: vert: bool will be deprecated in a future version. Use orientation: {'vertical', 'horizontal'} instead.
+  artists = ax.bxp(**boxplot_kws)
+/home/mantran/.local/lib/python3.10/site-packages/seaborn/categorical.py:700: PendingDeprecationWarning: vert: bool will be deprecated in a future version. Use orientation: {'vertical', 'horizontal'} instead.
+  artists = ax.bxp(**boxplot_kws)
+./mnt/data2tb/mantran/Test/Data-Analysis-with-Python-freeCodeCamp/boilerplate-page-view-time-series-visualizer/test_module.py:7: FutureWarning: Calling int on a single element Series is deprecated and will raise a TypeError in the future. Use int(ser.iloc[0]) instead
+  actual = int(time_series_visualizer.df.count(numeric_only=True))
+....
+======================================================================
+FAIL: test_bar_plot_number_of_bars (test_module.BarPlotTestCase)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data2tb/mantran/Test/Data-Analysis-with-Python-freeCodeCamp/boilerplate-page-view-time-series-visualizer/test_module.py", line 63, in test_bar_plot_number_of_bars
+    self.assertEqual(actual, expected, "Expected a different number of bars in bar chart.")
+AssertionError: 61 != 49 : Expected a different number of bars in bar chart.
+
+----------------------------------------------------------------------
+Ran 11 tests in 1.417s
+
+FAILED (failures=1)
